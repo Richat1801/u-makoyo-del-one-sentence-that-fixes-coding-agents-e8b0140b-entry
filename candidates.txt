@@ -1,0 +1,7 @@
+Before declaring any task done, run the project's real test command and quote its passing output; if you cannot run it, say so instead of claiming success.
+Never claim a fix works until you have run the project's own tests and pasted their passing output; if you cannot run them, say so.
+Before calling any function you did not read in this repo, open its real docs or source and quote the exact signature; never guess an API from memory.
+After every edit, run the project's own test command and report the exact failing output before changing anything else.
+If a check you need cannot run, stop and say exactly what is unverified; never mark a task done on an assumption.
+Do not add a feature until its failing test exists and the current tests still pass.
+When a library call fails, read the installed version's source or docs before retrying it; never invent a parameter to make it compile.
